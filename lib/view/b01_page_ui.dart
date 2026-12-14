@@ -15,16 +15,16 @@ class _B01PageUIState extends State<B01PageUI> {
   Widget build(BuildContext context) {
     return LandingPage(
       designWidth: 428,
-      backButton: const PageBackButton(color: blue),
+      backButton: const PageBackButton(color: Color.fromARGB(255, 26, 42, 115)),
       background: const LinearGradient(
         begin: Alignment.topCenter,
         end: Alignment.bottomCenter,
-        colors: [Colors.white, Color(0xFFF5F7FF)],
+        colors: [Color.fromARGB(255, 251, 230, 230), Color.fromARGB(255, 213, 218, 238)],
         stops: [.52, 1],
       ),
       builder: (s) {
         final label = TextStyle(
-            color: Colors.white,
+            color: const Color.fromARGB(255, 228, 228, 228),
             fontWeight: FontWeight.w600,
             fontSize: 18 * s,
             letterSpacing: -.3);
@@ -45,7 +45,7 @@ class _B01PageUIState extends State<B01PageUI> {
             Text('Discover Your', textAlign: TextAlign.center, style: title),
             Text('Dream Job here',
                 textAlign: TextAlign.center,
-                style: title.copyWith(color: blue)),
+                style: title.copyWith(color: const Color.fromARGB(255, 111, 137, 253))),
             SizedBox(height: 23 * s),
             Padding(
               padding: EdgeInsets.symmetric(horizontal: 36 * s),
@@ -56,7 +56,7 @@ class _B01PageUIState extends State<B01PageUI> {
                     letterSpacing: 0,
                     fontSize: 15 * s,
                     height: 1.6,
-                    color: muted),
+                    color: const Color.fromARGB(255, 66, 68, 79)),
               ),
             ),
             SizedBox(height: 90 * s),

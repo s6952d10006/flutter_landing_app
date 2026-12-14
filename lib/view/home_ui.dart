@@ -56,7 +56,7 @@ class _Destination extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final first = page == 'A';
-    final foreground = first ? const Color(0xFF431A48) : Colors.white;
+    final foreground = first ? const Color.fromARGB(255, 161, 68, 171) : Colors.white;
     final s = scale;
     final radius = BorderRadius.circular(24 * s);
     return Padding(
