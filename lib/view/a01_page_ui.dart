@@ -73,7 +73,7 @@ class _A01PageUIState extends State<A01PageUI> {
             SizedBox(height: 26 * s),
             Text('Dev Family', style: title, textAlign: TextAlign.center),
             Text('Flutter&Dart by SAU',
-                style: title.copyWith(color: berry),
+                style: title.copyWith(color: const Color.fromARGB(255, 225, 50, 167)),
                 textAlign: TextAlign.center),
             SizedBox(height: 18 * s),
             Padding(
